@@ -1,0 +1,8 @@
+name: cross workflow
+on: push
+jobs:
+  cross_workflow:
+    uses:  ./.github/workflows/reusable.yaml
+    with:
+      name: "Raajarapu"
+    
