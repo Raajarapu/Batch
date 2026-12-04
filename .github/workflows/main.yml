@@ -3,5 +3,4 @@ on: push
 jobs:
   cross_workflow:
     uses: Raajarapu/reusable/.github/workflows/reusable.yaml@main
-    with:
-      name: "Raajarapu"
+    
