@@ -2,7 +2,7 @@ name: cross workflow
 on: push
 jobs:
   cross_workflow:
-    uses:  Raajarapu/Batch/.github/workflows/reusable.yaml@main
+    uses: Raajarapu/Batch/.github/workflows/reusable.yaml@main
     with:
       name: "Raajarapu"
     
