@@ -2,5 +2,5 @@ name: cross workflow
 on: push
 jobs:
   cross_workflow:
-    uses: Raajarapu/reusable/.github/workflows/reusable.yaml@main
+    uses: ravulapallikiran/reusable-demo/.github/workflows/reusable.yml@main
     
